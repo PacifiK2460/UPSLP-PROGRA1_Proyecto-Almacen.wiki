@@ -1,1 +1,1 @@
-> Way to bother to explain
+> Way too bother to explain
