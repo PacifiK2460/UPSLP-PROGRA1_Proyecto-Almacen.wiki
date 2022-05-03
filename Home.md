@@ -1,1 +1,1 @@
-Welcome to the PROYECTO wiki!
+Bienvenido, en esta wiki podras encotrar ambos documentos: Manual de Usuario y Manual del Programador
