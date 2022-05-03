@@ -1,0 +1,1 @@
+Cualquier error, favor de reportarlo en la pestaña _Issues_ o por algun medio personal.
