@@ -82,7 +82,7 @@ Se mostrará un lista de todos los Pedidos que pertenezcan al grupo selecionado,
 ## Registro de Entregas
 Se le pedira al usuario el ID del pedido a procesar, este pedido se marcara como entregado y las cantidades respectivas de la cesta del Cliente seran restadas de la existencia actual del Almacen de Productos.
 
-![Registrar entrega](https://github.com/PacifiK2460/PROYECTO/blob/beta/docs/imgs/registrar_pedido.gif)
+![Registrar entrega](https://github.com/PacifiK2460/PROYECTO/blob/beta/docs/imgs/registrar_entrega.gif)
 
 ## Modificación de estado de Entrega
 Se le pedirá al usuario el ID del pedido de procesar, donde este pedido cambiará a Cancelado si esta Activo y viceversa, si esta Entregado no se hara ningun cambio.
