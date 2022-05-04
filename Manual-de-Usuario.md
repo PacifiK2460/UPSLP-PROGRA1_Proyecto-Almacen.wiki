@@ -85,4 +85,4 @@ Se le pedira al usuario el ID del pedido a procesar, este pedido se marcara como
 Se le pedirá al usuario el ID del pedido de procesar, donde este pedido cambiará a Cancelado si esta Activo y viceversa, si esta Entregado no se hara ningun cambio.
 
 ## Salida del Sistema
-Cierra todas las bases de datos y finaliza la seción
+Cierra todas las bases de datos y finaliza la sesión
