@@ -31,7 +31,8 @@ Despues de avanzar de la _splash screen_ (usando cualquier tecla), el usuario es
 El movimiento entre este menu es intuitivo, como es descrito en la parte inferior, el usuario usará las teclas _flechas_ para seleccionar la opción y tendra que precionar _enter_ para ejecutar la orden. La opción actual se ve resaltada con un color distinto al resto.
 
 ## Consulta de Almacén
-![Pantalla Principal](https://github.com/PacifiK2460/PROYECTO/blob/beta/docs/imgs/pantalla_principal.png)
+
+![Pantalla Principal](https://github.com/PacifiK2460/PROYECTO/blob/beta/docs/imgs/consulta_de_almacen.png)
 
 En este aparte el usuario encontrará un listado de todos los productos almacenados en memoria en una tabla, al precionar cualquier tecla, el usuario es regresado a la pantalla principal.
 
