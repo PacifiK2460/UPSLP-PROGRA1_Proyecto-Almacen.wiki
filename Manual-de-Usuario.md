@@ -33,7 +33,7 @@ El movimiento entre este menu es intuitivo, como es descrito en la parte inferio
 
 ## Consulta de Almacén
 
-![Pantalla Principal](https://github.com/PacifiK2460/PROYECTO/blob/beta/docs/imgs/consulta_de_almacen.png)
+![Almacen](https://github.com/PacifiK2460/UPSLP-PROGRA1_Proyecto-Almacen/blob/beta/docs/imgs/almacen.gif)
 
 En este aparte el usuario encontrará un listado de todos los productos almacenados en memoria en una tabla, al precionar cualquier tecla, el usuario es regresado a la pantalla principal.
 
