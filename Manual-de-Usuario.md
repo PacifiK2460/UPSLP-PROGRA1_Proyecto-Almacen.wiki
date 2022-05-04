@@ -26,6 +26,8 @@ Sistema Operativo GNU / Linux, (La versión para MS Windows esta en desarrollo).
 ## Pantalla Principal
 ![Pantalla Principal](https://github.com/PacifiK2460/PROYECTO/blob/beta/docs/imgs/pantalla_principal.png)
 
+![Pantalla Principal](https://github.com/PacifiK2460/UPSLP-PROGRA1_Proyecto-Almacen/blob/master/docs/imgs/main-final.svg)
+
 Despues de avanzar de la _splash screen_ (usando cualquier tecla), el usuario es recibido con un menu cuyas iteraciones son descritas bajo el concepto de la opción. En cada faceta, en la parte superior el usuario va a encontrar la ruta de la opción, en la parte inferior va a encontrar indicación / _hints_ que podrá usar con el teclado, ademas de demas información util.
 
 El movimiento entre este menu es intuitivo, como es descrito en la parte inferior, el usuario usará las teclas _flechas_ para seleccionar la opción y tendra que precionar _enter_ para ejecutar la orden. La opción actual se ve resaltada con un color distinto al resto.
