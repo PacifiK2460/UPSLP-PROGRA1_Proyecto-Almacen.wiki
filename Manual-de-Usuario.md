@@ -24,9 +24,8 @@ Que el alumno aplique los conocimientos básicos de programación estructurada p
 Sistema Operativo GNU / Linux, (La versión para MS Windows esta en desarrollo).
 
 ## Pantalla Principal
-![Pantalla Principal](https://github.com/PacifiK2460/PROYECTO/blob/beta/docs/imgs/pantalla_principal.png)
 
-![Pantalla Principal](https://github.com/PacifiK2460/UPSLP-PROGRA1_Proyecto-Almacen/blob/master/docs/imgs/main-final.svg)
+![Pantalla Principal](https://github.com/PacifiK2460/UPSLP-PROGRA1_Proyecto-Almacen/blob/beta/docs/imgs/menu.gif)
 
 Despues de avanzar de la _splash screen_ (usando cualquier tecla), el usuario es recibido con un menu cuyas iteraciones son descritas bajo el concepto de la opción. En cada faceta, en la parte superior el usuario va a encontrar la ruta de la opción, en la parte inferior va a encontrar indicación / _hints_ que podrá usar con el teclado, ademas de demas información util.
 
